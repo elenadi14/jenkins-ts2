@@ -1,0 +1,146 @@
+{
+  "config": {
+    "configFile": "C:\\Users\\elena\\Desktop\\POM\\typescript-playwright-bdd\\playwright.config.ts",
+    "rootDir": "C:/Users/elena/Desktop/POM/typescript-playwright-bdd/tests",
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": "C:\\Users\\elena\\Desktop\\POM\\typescript-playwright-bdd\\playwright.setup.ts",
+    "globalTeardown": "C:\\Users\\elena\\Desktop\\POM\\typescript-playwright-bdd\\playwright.teardown.ts",
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "reporter": [
+      [
+        "html",
+        {
+          "outputFolder": "test-reports",
+          "open": "never"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "test-reports/index.json"
+        }
+      ],
+      [
+        "junit",
+        {
+          "outputFile": "test-reports/junit.xml"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "quiet": false,
+    "projects": [
+      {
+        "outputDir": "C:/Users/elena/Desktop/POM/typescript-playwright-bdd/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "C:/Users/elena/Desktop/POM/typescript-playwright-bdd/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.spec.ts"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "shard": null,
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "3way",
+    "version": "1.56.1",
+    "workers": 8,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "digital_downloads.spec.ts",
+      "file": "digital_downloads.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Digital Downloads Page - Sorting",
+          "file": "digital_downloads.spec.ts",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "should verify page is loaded with heading",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1453,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-13T04:42:48.171Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\elena\\Desktop\\POM\\typescript-playwright-bdd\\test-results\\digital_downloads-Digital--059bd-page-is-loaded-with-heading-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\elena\\Desktop\\POM\\typescript-playwright-bdd\\test-results\\digital_downloads-Digital--059bd-page-is-loaded-with-heading-chromium\\video.webm"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\elena\\Desktop\\POM\\typescript-playwright-bdd\\test-results\\digital_downloads-Digital--059bd-page-is-loaded-with-heading-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "e3e5ccde68e2ceb26078-1d46089b953c374da96d",
+              "file": "digital_downloads.spec.ts",
+              "line": 15,
+              "column": 5
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-02-13T04:42:46.159Z",
+    "duration": 4564.815999999999,
+    "expected": 1,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

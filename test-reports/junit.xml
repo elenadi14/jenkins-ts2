@@ -1,0 +1,15 @@
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="4.564815999999999">
+<testsuite name="digital_downloads.spec.ts" timestamp="2026-02-13T04:42:47.049Z" hostname="chromium" tests="1" failures="0" skipped="0" time="1.453" errors="0">
+<testcase name="Digital Downloads Page - Sorting › should verify page is loaded with heading" classname="digital_downloads.spec.ts" time="1.453">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\digital_downloads-Digital--059bd-page-is-loaded-with-heading-chromium\test-finished-1.png]]
+
+[[ATTACHMENT|..\test-results\digital_downloads-Digital--059bd-page-is-loaded-with-heading-chromium\video.webm]]
+
+[[ATTACHMENT|..\test-results\digital_downloads-Digital--059bd-page-is-loaded-with-heading-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>
